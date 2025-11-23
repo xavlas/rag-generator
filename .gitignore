@@ -1,0 +1,117 @@
+# RAG Knowledge Base - .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+*.pyo
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+*.manifest
+*.spec
+
+# Virtual Environment
+venv/
+env/
+ENV/
+backend/venv/
+backend/env/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# RAG Database & Storage
+backend/rag_db/*.pkl
+backend/rag_db/*.npy
+backend/rag_db/documents.json
+backend/rag_db/metadata.json
+backend/rag_db/documents.pkl
+backend/rag_db/embeddings.pkl
+backend/rag_db/embeddings.npy
+backend/chroma_db/
+
+# Uploaded Documents (PDFs and other files)
+backend/uploaded_files/*.pdf
+backend/uploaded_files/*.txt
+backend/uploaded_files/*.docx
+backend/uploaded_files/*.doc
+uploaded_files/*.pdf
+uploaded_files/*.txt
+
+# Keep directory structure
+!backend/uploaded_files/.gitkeep
+!backend/rag_db/.gitkeep
+
+# Model Cache (sentence-transformers, huggingface)
+backend/model_cache/
+.cache/
+*.cache
+backend/.cache/
+
+# Temporary files
+backend/temp/
+*.tmp
+*.log
+*.log.*
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.nuxt/
+frontend/.output/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.sublime-project
+*.sublime-workspace
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+.AppleDouble
+.LSOverride
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+.hypothesis/
+
+# Docker
+*.log
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Documents directory (comment if you want to track documents)
+documents/*.pdf
